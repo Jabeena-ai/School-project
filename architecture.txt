@@ -1,0 +1,42 @@
+school-student-management/
+│
+├── backend/
+│   │
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── main.py
+│   │   ├── database.py
+│   │   ├── models.py
+│   │   ├── schemas.py
+│   │   ├── crud.py
+│   │   └── routes/
+│   │       ├── __init__.py
+│   │       └── students.py
+│   │
+│   ├── requirements.txt
+│   └── school.db
+│
+├── frontend/
+│   │
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── StudentForm.jsx
+│   │   │   ├── StudentTable.jsx
+│   │   │   └── SearchBar.jsx
+│   │   │
+│   │   ├── pages/
+│   │   │   ├── Dashboard.jsx
+│   │   │   ├── AddStudent.jsx
+│   │   │   └── ViewStudents.jsx
+│   │   │
+│   │   ├── services/
+│   │   │   └── studentService.js
+│   │   │
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
+│   └── package.json
+│
+├── .gitignore
+└── README.md
